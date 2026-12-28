@@ -1,0 +1,12 @@
+name: orders_handson
+version: '1.0.0'
+config-version: 2
+profile: orders_handson
+model-paths: [models]
+test-paths: [tests]
+models:
+  orders_handson:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

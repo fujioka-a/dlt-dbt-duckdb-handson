@@ -1,0 +1,6 @@
+[
+  {"order_id": 1, "ordered_at": "2026-12-12", "status": "paid", "amount_yen": 3000},
+  {"order_id": 2, "ordered_at": "2026-12-12", "status": "cancelled", "amount_yen": 1000},
+  {"order_id": 3, "ordered_at": "2026-12-13", "status": "paid", "amount_yen": 2000},
+  {"order_id": 4, "ordered_at": "2026-12-13", "status": "pending", "amount_yen": 4000}
+]

@@ -1,0 +1,8 @@
+orders_handson:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('HANDSON_DB_PATH') }}"
+      schema: analytics
+      threads: 1

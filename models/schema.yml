@@ -1,0 +1,11 @@
+version: 2
+models:
+  - name: daily_sales
+    description: 支払い済み注文の日次売上（架空データ）
+    columns:
+      - name: ordered_date
+        data_tests: [unique, not_null]
+      - name: paid_order_count
+        data_tests: [not_null]
+      - name: sales_yen
+        data_tests: [not_null]
